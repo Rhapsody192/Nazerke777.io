@@ -1,0 +1,113 @@
+/* Base layout */
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(180deg, #f5f7fa, #e4ebf3);
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+/* Header */
+header {
+  background: #004aad;
+  color: white;
+  padding: 20px 0;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #004aad;
+  color: #fff;
+  margin-top: 30px;
+}
+
+/* Section cards */
+.card {
+  background: white;
+  max-width: 800px;
+  margin: 25px auto;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+h2 {
+  color: #004aad;
+}
+
+/* Buttons */
+.btn {
+  background: #004aad;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 16px;
+  margin: 5px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.btn:hover {
+  background: #0072ff;
+  transform: scale(1.05);
+}
+
+.btn-group {
+  margin-top: 10px;
+}
+
+/* Form */
+form input {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  margin-right: 10px;
+}
+
+.live-output {
+  margin-top: 10px;
+  background: #eef3fa;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+/* Boxes for animation */
+.box {
+  width: 100px;
+  height: 100px;
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+  border-radius: 10px;
+  margin: 10px 0;
+  position: relative;
+}
+
+/* Accordion */
+.accordion-item {
+  margin-bottom: 10px;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #ccc;
+}
+
+.section-title {
+  background: #0072ff;
+  color: white;
+  padding: 10px;
+  margin: 0;
+  cursor: pointer;
+}
+
+.section-content {
+  display: none;
+  background: #f9f9f9;
+  padding: 10px;
+}
